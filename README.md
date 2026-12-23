@@ -166,6 +166,10 @@ With Visual Studio Code:
 
 ## 🧪 Testing
 
+Dependency-free [JavaScript CLI examples](scripts/README.md) create/open an
+election, encrypt/cast test votes, and close/decrypt results using an existing
+published key ceremony.
+
 End-to-end integration tests can be found in the [`/tests/integration`](/tests/integration) folder. To see them in action, run:
 
 ```bash
