@@ -183,6 +183,9 @@ A Postman collection is also available to test the API located in the [`/tests/p
 
 ## 📝 Documentation
 
+For an election setup, guardian ceremony, voting, and tally walkthrough, see
+the [election flow guide](docs/election-flow.md).
+
 **FastApi** defaultly has API documentation built in. The following is available after running:
 
 - **[SwaggerUI](https://github.com/swagger-api/swagger-ui)** at [`http://127.0.0.1:8000/docs`](http://127.0.0.1:8000/docs) or [`http://127.0.0.1:8001/docs`](http://127.0.0.1:8001/docs), depending on the API mode
